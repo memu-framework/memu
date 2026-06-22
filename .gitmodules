@@ -1,0 +1,36 @@
+[submodule "components/core.tools.alpine"]
+	path = components/core.tools.alpine
+	url = https://github.com/alpinelinux/alpine-chroot-install.git
+[submodule "components/core.common.generic"]
+	path = components/core.common.generic
+	url = https://github.com/memu-framework/core.common.generic.git
+[submodule "components/core.endian.generic"]
+	path = components/core.endian.generic
+	url = https://github.com/memu-framework/core.endian.generic.git
+[submodule "components/core.linker.generic"]
+	path = components/core.linker.generic
+	url = https://github.com/memu-framework/core.linker.generic.git
+[submodule "components/core.main.generic"]
+	path = components/core.main.generic
+	url = https://github.com/memu-framework/core.main.generic.git
+[submodule "components/core.memory.generic"]
+	path = components/core.memory.generic
+	url = https://github.com/memu-framework/core.memory.generic.git
+[submodule "components/core.mips32.generic"]
+	path = components/core.mips32.generic
+	url = https://github.com/memu-framework/core.mips32.generic.git
+[submodule "components/core.orchestrator.generic"]
+	path = components/core.orchestrator.generic
+	url = https://github.com/memu-framework/core.orchestrator.generic.git
+[submodule "components/core.parser.generic"]
+	path = components/core.parser.generic
+	url = https://github.com/memu-framework/core.parser.generic.git
+[submodule "components/core.toolchain.mips32"]
+	path = components/core.toolchain.mips32
+	url = https://github.com/memu-framework/core.toolchain.mips32.git
+[submodule "components/core.tools.builder"]
+	path = components/core.tools.builder
+	url = https://github.com/memu-framework/core.tools.builder.git
+[submodule "components/core.x86.generic"]
+	path = components/core.x86.generic
+	url = https://github.com/memu-framework/core.x86.generic.git
